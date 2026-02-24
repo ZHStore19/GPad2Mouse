@@ -32,7 +32,7 @@ This script is mapped specifically for **X-Input** devices:
 
 ## 📦 INSTALLATION GUIDE
 1. **Install Py2Droid:** Download the `.zip` module and flash it via your Root Manager (Magisk/KSU). Reboot your device.
-2. **Deploy Script:** Copy `mouse_free.py` to `/data/adb/`. *(Note: You may need to edit the `DEVICE_PATH` inside this file if your gamepad is not on `event5`)*.
+2. **Deploy Script:** Copy `mouse_free.py` to `/data/adb/`. *(Note: You may need to edit the `DEVICE_PATH` inside this file if your gamepad is not on `event5` by using command `getevent -l -c 5` on terminal with `su`)*.
 3. **Setup Auto-Boot:** Copy `mouse_boot.sh` to `/data/adb/service.d/`.
 4. **Set Permissions:**
    Open terminal (su) and run:
@@ -40,7 +40,7 @@ This script is mapped specifically for **X-Input** devices:
 5. **Testing:**
    Still in the terminal (su), run the script manually:
    `sh /data/adb/service.d/mouse_boot.sh`
-   *(Wait 10 seconds for the cursor to appear. Move your Right Analog to test).*
+   *(Wait 4-10 seconds for the cursor to appear. Move your Right Analog to test).*
    To disable the mouse, enter this command:
    `pkill python3`
 
