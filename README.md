@@ -53,7 +53,7 @@ This script is mapped specifically for **X-Input** devices:
 ## 🚀 GET THE PRO VERSION
 Tired of manual configuration? Want to easily toggle between Game Mode and Mouse Mode while playing? 
 
-👉 **[CLICK HERE TO GET THE PRO VERSION](LINK_BLOG_ATAU_URL_LOCKER_NANTI_DISINI)**
+👉 **[CLICK HERE TO GET THE PRO VERSION](https://zhstore19.blogspot.com/2026/02/gpad2mouse-gamepad-to-mouse-android-root.html)**
 
 ---
 
