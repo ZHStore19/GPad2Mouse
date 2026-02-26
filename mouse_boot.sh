@@ -9,7 +9,7 @@ done
 sleep 2
 
 # --- LOGIKA PINTAR (SMART DETECTOR) ---
-PRO_SCRIPT="/data/adb/gpad2mouse_pro_v6_2.py"
+PRO_SCRIPT="/data/adb/gpad2mouse_pro_v7.0.py"
 FREE_SCRIPT="/data/adb/gpad2mouse_free.py"
 
 if [ -f "$PRO_SCRIPT" ]; then
