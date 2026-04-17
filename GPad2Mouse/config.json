@@ -1,0 +1,23 @@
+{
+  "default": {
+    "name": "Generic X-Input / Xbox",
+    "CENTER": 32768,
+    "AXIS_X": 3,
+    "AXIS_Y": 4,
+    "AXIS_SCROLL_X": 0,
+    "AXIS_SCROLL_Y": 1,
+    "AXIS_LT": 2,
+    "AXIS_RT": 5,
+    "BTN_START": 311,
+    "BTN_LB": 308,
+    "BTN_RB": 309,
+    "BTN_L3": 312,
+    "BTN_R3": 313,
+    "BTN_A": 304,
+    "BTN_B": 305,
+    "BTN_X": 306,
+    "BTN_Y": 307,
+    "AXIS_HAT_X": 16,
+    "AXIS_HAT_Y": 17
+  }
+}
