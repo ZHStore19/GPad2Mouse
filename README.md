@@ -91,6 +91,7 @@ GPad2Mouse_Free_v3.1.zip
    sh /data/adb/service.d/mouse_boot.sh
    ```
 6. **Wait & Test:** Wait about 10 seconds. Connect your Gamepad and move the Right Analog stick. The cursor should appear!
+
 <details>
 <summary><b>⚙️ FOR NON-MAGISK USERS (SuperSU / Legacy Root)</b></summary>
 <br>
@@ -111,7 +112,13 @@ chmod 755 /system/etc/install-recovery.sh
 ---
 
 ## 🎥 INSTALLATION GUIDE VIDEO
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Mdtu7aoMudw?start=300" frameborder="0" allowfullscreen></iframe>
+*(Click the image below to watch the full tutorial, including Python Transplantation on 32-bit devices and how to use the Mapper!)*
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=Mdtu7aoMudw&t=300s">
+    <img src="https://img.youtube.com/vi/Mdtu7aoMudw/maxresdefault.jpg" alt="GPad2Mouse Tutorial Video" width="600">
+  </a>
+</div>
 
 ---
 
