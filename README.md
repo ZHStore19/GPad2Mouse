@@ -42,6 +42,15 @@ We understand your concern regarding Root access. We guarantee that GPad2Mouse i
 
 ---
 
+## 📱 TESTED ON DEVICES
+GPad2Mouse has been rigorously tested and confirmed working on:
+- **Realme 8i** (Android 11 - 64-bit / Magisk)
+- **STB HG680P** (Android 6.0 - 32-bit / SuperSU)
+- **Samsung Galaxy Note 3 (HA3G)** (Custom ROM Android 7.1.2 - 32-bit / Magisk)
+- *(Should work on almost all Rooted Android devices running Android 5.0 up to Android 14+).*
+
+---
+
 ## 🛠️ PREREQUISITES
 1. **Root Access:** SuperSU, Magisk, KernelSU, or APatch.
 2. **Python Environment for 64-bit devices:** You MUST install **Py2Droid** (Python for Magisk). 
