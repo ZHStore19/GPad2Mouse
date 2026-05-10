@@ -110,8 +110,8 @@ chmod 755 /system/etc/install-recovery.sh
 
 ---
 
-## 🎥 INSTALLATION GUIDE VIDEO (Coming Soon)
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ID_Video?start=135" frameborder="0" allowfullscreen></iframe>
+## 🎥 INSTALLATION GUIDE VIDEO
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Mdtu7aoMudw?start=300" frameborder="0" allowfullscreen></iframe>
 
 ---
 
